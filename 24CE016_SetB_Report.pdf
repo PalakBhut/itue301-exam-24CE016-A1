@@ -1,0 +1,185 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+5 0 obj
+<< /Length 2405 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 48 780 Tm
+(ITUE301 AWDF Practical Examination Report \(SET B\)) Tj
+/F1 10 Tf
+1 0 0 1 48 759 Tm
+(Project: MediSlot Clinic Appointment Booking System | Roll No: 24CE016 | Batch: A1) Tj
+/F1 8 Tf
+1 0 0 1 48 744 Tm
+(----------------------------------------------------------------------------------------------------) Tj
+/F2 11 Tf
+1 0 0 1 48 731 Tm
+(STATUS: PENDING VISUAL EVIDENCE \(NO FABRICATED SCREENSHOTS\)) Tj
+/F1 9 Tf
+1 0 0 1 48 715 Tm
+(This PDF includes genuine measured CLI/API outputs and marks GUI screenshots pending manual capture.) Tj
+/F1 8 Tf
+1 0 0 1 48 701 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 688 Tm
+(1. MyAppointmentsPage \(Cards, Status Badges & Both Filters\) [PENDING MANUAL SCREENSHOT]) Tj
+/F1 9 Tf
+1 0 0 1 48 672 Tm
+(Action: Start backend & frontend, open http://localhost:5173/my-appointments, capture cards + badges + filters.) Tj
+/F1 9 Tf
+1 0 0 1 48 658 Tm
+(Save screenshot as: evidence/01-my-appointments.png) Tj
+/F1 8 Tf
+1 0 0 1 48 644 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 631 Tm
+(2. POST /api/v1/appointments Returning 201 [API VERIFIED | GUI SCREENSHOT PENDING]) Tj
+/F3 8 Tf
+1 0 0 1 48 615 Tm
+([POST] [/api/v1/appointments] [201] [49.27 ms] | appointmentNo=MS1796718219182268 | fee=500) Tj
+/F1 9 Tf
+1 0 0 1 48 602 Tm
+(Action: Capture Postman or Chrome Network tab for HTTP 201 -> evidence/02-post-appointment-201.png) Tj
+/F1 8 Tf
+1 0 0 1 48 588 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 575 Tm
+(3. Double-Booked Appointment Returning 409 [API VERIFIED | GUI SCREENSHOT PENDING]) Tj
+/F3 8 Tf
+1 0 0 1 48 559 Tm
+([POST] [/api/v1/appointments] [409] [10.23 ms] | Selected time slot already booked) Tj
+/F1 9 Tf
+1 0 0 1 48 546 Tm
+(Action: Capture Postman or Chrome Network tab for HTTP 409 -> evidence/03-double-book-409.png) Tj
+/F1 8 Tf
+1 0 0 1 48 532 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 519 Tm
+(4. Vite Production Build Output \(Separate DoctorPanel Chunk\) [MEASURED]) Tj
+/F3 8 Tf
+1 0 0 1 48 503 Tm
+(dist/index.html                        0.43 kB | gzip:  0.30 kB) Tj
+/F3 8 Tf
+1 0 0 1 48 490 Tm
+(dist/assets/index-D2NaFn4d.css         6.68 kB | gzip:  1.88 kB) Tj
+/F3 8 Tf
+1 0 0 1 48 477 Tm
+(dist/assets/DoctorPanel-Cvd2WIue.js    4.22 kB | gzip:  1.57 kB) Tj
+/F3 8 Tf
+1 0 0 1 48 464 Tm
+(dist/assets/index-Dq42UNOc.js        180.48 kB | gzip: 58.42 kB) Tj
+/F1 9 Tf
+1 0 0 1 48 451 Tm
+(Baseline before React.lazy: 183.32 kB \(58.61 kB gzip\) -> After: 180.48 kB main + 4.22 kB DoctorPanel.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1919 >>
+stream
+BT
+/F2 11 Tf
+1 0 0 1 48 780 Tm
+(5. Slow 3G Network Tab Showing DoctorPanel Loads Only on /doctor [PENDING MANUAL SCREENSHOT]) Tj
+/F1 9 Tf
+1 0 0 1 48 764 Tm
+(Action: Open Chrome DevTools Network tab ONLY \(do NOT open Elements panel\), set Slow 3G + Disable cache.) Tj
+/F1 9 Tf
+1 0 0 1 48 750 Tm
+(Verify DoctorPanel-*.js is absent on /my-appointments and downloads only when opening /doctor.) Tj
+/F1 9 Tf
+1 0 0 1 48 736 Tm
+(Save screenshot as: evidence/05-slow3g-doctor-chunk.png) Tj
+/F1 8 Tf
+1 0 0 1 48 722 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 709 Tm
+(6. X-Cache: MISS then HIT Headers & Measured Timings [MEASURED | GUI SCREENSHOT PENDING]) Tj
+/F3 8 Tf
+1 0 0 1 48 693 Tm
+(Run 1: MISS = 79.61 ms, HIT = 13.27 ms) Tj
+/F3 8 Tf
+1 0 0 1 48 680 Tm
+(Run 2: MISS = 12.76 ms, HIT =  7.70 ms) Tj
+/F3 8 Tf
+1 0 0 1 48 667 Tm
+(Run 3: MISS = 12.18 ms, HIT =  5.97 ms) Tj
+/F3 8 Tf
+1 0 0 1 48 654 Tm
+(Average: MISS = 34.85 ms | HIT = 8.98 ms) Tj
+/F1 9 Tf
+1 0 0 1 48 641 Tm
+(Action: Capture response headers showing X-Cache: MISS and X-Cache: HIT -> evidence/06-xcache-miss-hit.png) Tj
+/F1 8 Tf
+1 0 0 1 48 627 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 614 Tm
+(7. Console Log Showing POST Response Before [REMINDER] done [MEASURED]) Tj
+/F3 8 Tf
+1 0 0 1 48 598 Tm
+([REMINDER] start 2026-12-08T08:23:39.218Z | appointmentNo=MS1796718219182268 | doctor=Dr. Ananya Sharma) Tj
+/F3 8 Tf
+1 0 0 1 48 585 Tm
+([POST] [/api/v1/appointments] [201] [49.27 ms]) Tj
+/F3 8 Tf
+1 0 0 1 48 572 Tm
+([REMINDER] done  2026-12-08T08:23:41.222Z | appointmentNo=MS1796718219182268 | SMS reminder sent) Tj
+/F1 8 Tf
+1 0 0 1 48 559 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 48 546 Tm
+(8. MongoDB Compass Showing Saved Appointment [PENDING MANUAL SCREENSHOT]) Tj
+/F1 9 Tf
+1 0 0 1 48 530 Tm
+(Action: Connect MongoDB Compass to mongodb://127.0.0.1:27017/medislot, open Appointment collection.) Tj
+/F1 9 Tf
+1 0 0 1 48 516 Tm
+(Capture saved appointment document -> evidence/08-mongodb-compass.png) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000285 00000 n 
+0000002742 00000 n 
+0000002888 00000 n 
+0000004859 00000 n 
+0000005005 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+5054
+%%EOF
