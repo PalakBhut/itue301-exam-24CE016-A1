@@ -87,13 +87,21 @@ function DoctorPanel() {
 
   async function handleStatusUpdate(e) {
     e.preventDefault();
+    if (statusLoading) return;
+
+    const identifier = appointmentId.trim();
+    if (!identifier) {
+      setStatusError('Please enter an appointment number or MongoDB ID.');
+      return;
+    }
+
     setStatusError('');
     setStatusResult('');
     setStatusLoading(true);
 
     try {
       const response = await fetch(
-        `${API_BASE}/appointments/${appointmentId.trim()}/status`,
+        `${API_BASE}/appointments/${encodeURIComponent(identifier)}/status`,
         {
           method: 'PATCH',
           headers: {
@@ -156,13 +164,13 @@ function DoctorPanel() {
 
           <form onSubmit={handleStatusUpdate} className="inline-form">
             <div className="form-group">
-              <label htmlFor="appointmentId">Appointment ID</label>
+              <label htmlFor="appointmentId">Appointment Number or MongoDB ID</label>
               <input
                 id="appointmentId"
                 type="text"
                 value={appointmentId}
                 onChange={(e) => setAppointmentId(e.target.value)}
-                placeholder="MongoDB Appointment _id"
+                placeholder="e.g. MS1796720735947448 or MongoDB _id"
                 required
               />
             </div>

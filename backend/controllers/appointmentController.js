@@ -1,3 +1,4 @@
+const mongoose = require('mongoose');
 const Doctor = require('../models/Doctor');
 const { Appointment } = require('../models/Appointment');
 const appointmentEvents = require('../events/appointmentEvents');
@@ -148,10 +149,15 @@ async function cancelAppointment(req, res, next) {
  */
 async function updateAppointmentStatus(req, res, next) {
   try {
-    const appointment = await Appointment.findById(req.params.id).populate(
-      'doctorId',
-      'name specialization'
-    );
+    const identifier = String(req.params.id || '').trim();
+    const isObjectId =
+      /^[a-fA-F0-9]{24}$/.test(identifier) && mongoose.isValidObjectId(identifier);
+
+    const appointment = await (
+      isObjectId
+        ? Appointment.findById(identifier)
+        : Appointment.findOne({ appointmentNo: identifier })
+    ).populate('doctorId', 'name specialization');
 
     if (!appointment) {
       return res.status(404).json({

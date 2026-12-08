@@ -21,7 +21,15 @@ app.use(cors({ exposedHeaders: ['X-Cache'] }));
 app.use(express.json());
 app.use(requestLogger);
 
-// Health check
+// API base info & health check
+app.get('/api/v1', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'MediSlot API is running',
+    version: 'v1',
+  });
+});
+
 app.get('/api/v1/health', (req, res) => {
   res.status(200).json({ success: true, message: 'MediSlot API is running' });
 });
